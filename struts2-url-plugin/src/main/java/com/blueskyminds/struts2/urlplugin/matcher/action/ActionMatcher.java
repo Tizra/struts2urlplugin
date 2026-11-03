@@ -3,7 +3,7 @@ package com.blueskyminds.struts2.urlplugin.matcher.action;
 import org.apache.struts2.dispatcher.mapper.ActionMapping;
 import com.blueskyminds.struts2.urlplugin.configuration.ActionSelector;
 import com.blueskyminds.struts2.urlplugin.matcher.MatchContext;
-import com.opensymphony.xwork2.config.Configuration;
+import org.apache.struts2.config.Configuration;
 
 /**
  * An ActionMatcher can match an Action within a Struts2 Configuration using the selector and context

@@ -2,8 +2,8 @@ package com.blueskyminds.struts2.urlplugin.configuration.digester;
 
 import com.blueskyminds.struts2.urlplugin.configuration.*;
 import com.blueskyminds.struts2.urlplugin.matcher.MatchContext;
-import com.opensymphony.xwork2.util.ClassLoaderUtil;
-import com.opensymphony.xwork2.inject.Inject;
+import org.apache.struts2.util.ClassLoaderUtil;
+import org.apache.struts2.inject.Inject;
 
 import java.util.List;
 import java.util.LinkedList;

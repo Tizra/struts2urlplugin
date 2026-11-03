@@ -6,13 +6,13 @@ import org.apache.struts2.ServletActionContext;
 import org.apache.commons.logging.LogFactory;
 import org.apache.commons.logging.Log;
 
-import javax.servlet.http.HttpServletRequest;
+import jakarta.servlet.http.HttpServletRequest;
 
-import com.opensymphony.xwork2.config.ConfigurationManager;
-import com.opensymphony.xwork2.config.Configuration;
-import com.opensymphony.xwork2.inject.Inject;
-import com.opensymphony.xwork2.inject.Container;
-import com.opensymphony.xwork2.ActionContext;
+import org.apache.struts2.config.ConfigurationManager;
+import org.apache.struts2.config.Configuration;
+import org.apache.struts2.inject.Inject;
+import org.apache.struts2.inject.Container;
+import org.apache.struts2.ActionContext;
 import com.blueskyminds.struts2.urlplugin.configuration.*;
 import com.blueskyminds.struts2.urlplugin.matcher.uri.URIMatcher;
 import com.blueskyminds.struts2.urlplugin.matcher.MatchContext;

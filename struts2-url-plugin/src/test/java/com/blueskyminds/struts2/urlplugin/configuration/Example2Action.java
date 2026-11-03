@@ -1,6 +1,6 @@
 package com.blueskyminds.struts2.urlplugin.configuration;
 
-import com.opensymphony.xwork2.ActionSupport;
+import org.apache.struts2.ActionSupport;
 
 /**
  * Date Started: 21/01/2008

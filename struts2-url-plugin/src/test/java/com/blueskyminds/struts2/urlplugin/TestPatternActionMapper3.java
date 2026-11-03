@@ -20,7 +20,7 @@ import com.blueskyminds.struts2.urlplugin.matcher.uri.URIMatcher;
 import com.blueskyminds.struts2.urlplugin.matcher.uri.DefaultURIMatcher;
 import com.blueskyminds.struts2.urlplugin.matcher.uri.keyword.KeywordURIMatcher;
 import com.blueskyminds.struts2.urlplugin.matcher.uri.regex.RegExURIMatcher;
-import com.opensymphony.xwork2.config.Configuration;
+import org.apache.struts2.config.Configuration;
 import org.apache.struts2.dispatcher.mapper.ActionMapping;
 
 /**

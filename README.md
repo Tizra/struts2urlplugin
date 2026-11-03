@@ -22,11 +22,11 @@ This builds on jitpack.io, for example:
 <dependency>
     <groupId>com.github.tizra</groupId>
     <artifactId>struts2urlplugin</artifactId>
-    <version>0.1-tizra.20</version>
+    <version>0.1-tizra.21</version>
 </dependency>
 ```
 
-Note that you have to create a tag 0.1-tizra.21 (or whatever, to name the version of the resulting build.)
+Note that you have to create a tag 0.1-tizra.22 (or whatever, to name the version of the resulting build.)
 
 In order to trigger Jitpack to build the resulting artifact from the tag, change your project that
 depends on this to include your newly-pushed tag as its dependency version.  When you run

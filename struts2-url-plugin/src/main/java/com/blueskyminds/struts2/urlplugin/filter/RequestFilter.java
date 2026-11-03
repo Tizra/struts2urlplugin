@@ -1,6 +1,6 @@
 package com.blueskyminds.struts2.urlplugin.filter;
 
-import javax.servlet.http.HttpServletRequest;
+import jakarta.servlet.http.HttpServletRequest;
 
 /**
  * Filters which Requests are processed by the ActionMapper

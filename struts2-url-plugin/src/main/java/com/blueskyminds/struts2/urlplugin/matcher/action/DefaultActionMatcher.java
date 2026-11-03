@@ -7,11 +7,11 @@ import com.blueskyminds.struts2.urlplugin.configuration.ActionSelector;
 import com.blueskyminds.struts2.urlplugin.matcher.action.namespace.NamespaceMatcher;
 import com.blueskyminds.struts2.urlplugin.matcher.action.name.ActionNameMatcher;
 import com.blueskyminds.struts2.urlplugin.matcher.MatchContext;
-import com.opensymphony.xwork2.config.Configuration;
-import com.opensymphony.xwork2.config.entities.PackageConfig;
-import com.opensymphony.xwork2.config.entities.ActionConfig;
-import com.opensymphony.xwork2.inject.Inject;
-import com.opensymphony.xwork2.inject.Container;
+import org.apache.struts2.config.Configuration;
+import org.apache.struts2.config.entities.PackageConfig;
+import org.apache.struts2.config.entities.ActionConfig;
+import org.apache.struts2.inject.Inject;
+import org.apache.struts2.inject.Container;
 
 import java.util.Map;
 

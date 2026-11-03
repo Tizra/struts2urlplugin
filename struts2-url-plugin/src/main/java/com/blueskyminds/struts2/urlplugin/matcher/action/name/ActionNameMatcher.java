@@ -2,8 +2,8 @@ package com.blueskyminds.struts2.urlplugin.matcher.action.name;
 
 import com.blueskyminds.struts2.urlplugin.matcher.MatchContext;
 import com.blueskyminds.struts2.urlplugin.configuration.ActionSelector;
-import com.opensymphony.xwork2.config.entities.ActionConfig;
-import com.opensymphony.xwork2.config.entities.PackageConfig;
+import org.apache.struts2.config.entities.ActionConfig;
+import org.apache.struts2.config.entities.PackageConfig;
 import org.apache.struts2.dispatcher.mapper.ActionMapping;
 
 /**

@@ -11,7 +11,7 @@ import com.blueskyminds.struts2.urlplugin.matcher.action.DefaultActionMatcher;
 import com.blueskyminds.struts2.urlplugin.matcher.action.ActionMatcher;
 import com.blueskyminds.struts2.urlplugin.configuration.ActionSelector;
 import com.blueskyminds.struts2.urlplugin.configuration.MockConfigurationFactory;
-import com.opensymphony.xwork2.config.Configuration;
+import org.apache.struts2.config.Configuration;
 import org.apache.struts2.dispatcher.mapper.ActionMapping;
 
 /**
